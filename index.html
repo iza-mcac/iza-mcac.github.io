@@ -1,0 +1,509 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Izabela Mamede</title>
+<meta name="description" content="Izabela Mamede, bioinformatician working on RNA isoforms, alternative splicing and long non-coding RNAs.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@500;600;700&family=Source+Sans+3:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#14161a);--ink:light-dark(#1d1f24,#ececec);--soft:light-dark(#5d626b,#a7abb3);--line:light-dark(#e2e2e2,#2c3038);--panel:light-dark(#f5f5f5,#1c1f25);--coral:light-dark(#e8453c,#ff7a6e);
+--t-isoforms:light-dark(#0f8b8d,#4cc9cb);--t-lncrna:light-dark(#2f63c9,#7aa2f2);--t-tools:light-dark(#6b4fc8,#a993f2);--t-singlecell:light-dark(#c47f00,#e8b04a);--t-pregnancy:light-dark(#b8337e,#e57ab6);--t-mirna:light-dark(#8a5a2b,#c49a6c);--t-virus:light-dark(#5f7f16,#a3c454);--t-other:light-dark(#7d8088,#9a9ea6)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:64px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 "Source Sans 3",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Schibsted Grotesk",system-ui,sans-serif;letter-spacing:-.02em;line-height:1.1;margin:0;text-wrap:balance}
+h2{font-size:clamp(26px,3.2vw,34px);margin-bottom:18px}
+h3{font-size:20px}
+a{color:inherit;text-decoration-color:color-mix(in srgb,currentColor 35%,transparent);text-underline-offset:3px}
+a:hover{text-decoration-color:currentColor}
+.wrap{max-width:1240px;margin:0 auto;padding:0 max(4vw,16px)}
+.band{padding-block:clamp(36px,5vw,72px);border-top:1px solid var(--line)}
+.muted{color:var(--soft)}
+button,input,select{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--coral);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:4px 22px;min-height:56px}
+nav .me{font:600 17px "Schibsted Grotesk",sans-serif;text-decoration:none;margin-right:auto}
+nav .links{display:flex;gap:18px;font-size:16px;overflow-x:auto;scrollbar-width:none}
+nav .links a{flex:none}
+@media(max-width:600px){nav .wrap{flex-wrap:nowrap;gap:16px}nav .me{flex:none}}
+nav .links a{text-decoration:none;color:var(--soft);padding:6px 0}
+nav .links a:hover{color:var(--ink)}
+</style>
+<nav><div class="wrap"><a class="me" href="#top">Izabela Mamede</a><div class="links"><a href="#network">Network</a><a href="#projects">Projects</a><a href="#publications">Publications</a><a href="#path">Path</a><a href="#teaching">Teaching</a><a href="#recognition">Recognition</a><a href="#contact">Contact</a></div></div></nav>
+
+<style>
+.intro{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:24px 56px;padding-block:clamp(28px,4vw,48px) 24px;align-items:end}
+.intro h1{font-size:clamp(40px,5vw,56px);line-height:1.02}
+.intro .role{font:500 19px/1.4 "Schibsted Grotesk",sans-serif;margin:14px 0 0;color:var(--soft)}
+.intro p.bio{margin:18px 0 0;max-width:62ch}
+.facts{list-style:none;margin:0;padding:0;font-size:16px;border-left:3px solid var(--coral);padding-left:16px}
+.facts li{padding:5px 0}
+.facts b{font-weight:600}
+.pills{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.pills a{border:1px solid var(--line);border-radius:6px;padding:6px 14px;text-decoration:none;font-size:15px;min-height:36px;display:inline-flex;align-items:center}
+.pills a:hover{border-color:var(--ink)}
+@media(max-width:760px){.intro{grid-template-columns:1fr}}
+</style>
+<header class="wrap intro" id="top">
+  <div>
+    <h1>Izabela Mamede</h1>
+    <p class="role">Bioinformatician reading RNA one transcript at a time</p>
+    <p class="bio">Most RNA-seq analyses stop at the gene. I look at the isoforms underneath: which ones a cell makes, which introns it keeps, which long non-coding RNAs it switches on, and how disease, infection and drugs reshape all of that. I'm a senior postdoc in the Laboratory of Bioinformatics and Computational Biology at INCA, Brazil's National Cancer Institute, with Mariana Boroni.</p>
+  </div>
+  <div>
+    <ul class="facts">
+      <li><b>PhD</b>, Biochemistry and Immunology, UFMG, 2026, summa cum laude</li>
+      <li><b>Thesis</b>: Analysis of transcriptomic data at the isoform level</li>
+      <li><b>Sandwich PhD</b>: The Rockefeller University, Mucida Lab</li>
+      <li><b>Pioneer Science</b> at IDOR: co-lead of a multi-omic atlas of CNS channelopathies</li>
+      <li><b>Bioconductor</b> Community Advisory Board (CAB)</li>
+    </ul>
+    <div class="pills">
+      <a href="https://orcid.org/0000-0002-0707-5588">ORCID</a>
+      <a href="https://scholar.google.com/citations?user=eTr5AkEAAAAJ&amp;hl=en">Google Scholar</a>
+      <a href="https://lattes.cnpq.br/7854459951544002">Lattes</a>
+      <a href="https://github.com/iza-mcac">GitHub</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </div>
+</header>
+
+<style>
+.net{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:0;border:1px solid var(--line);border-radius:6px;overflow:hidden;background:var(--bg)}
+.fig{position:relative;min-height:clamp(420px,62vh,640px);touch-action:none}
+.fig>svg{position:absolute;inset:0;width:100%;height:100%;display:block}
+.fig svg text{font:13px "Source Sans 3",sans-serif;fill:var(--ink);paint-order:stroke;stroke:var(--bg);stroke-width:4px;stroke-linejoin:round;pointer-events:none}
+.fig .lk{stroke:var(--line);stroke-width:1}
+.fig .lk.me{stroke:color-mix(in srgb,var(--coral) 30%,var(--line))}
+.fig .lk.init{stroke:var(--soft);stroke-dasharray:4 3}
+.fig svg text.it{font-weight:600;font-size:14px}
+.fig .nd{cursor:pointer}
+.fig .dim{opacity:.12}
+.side{border-left:1px solid var(--line);background:var(--panel);padding:18px;display:flex;flex-direction:column;gap:12px;font-size:15px;max-height:clamp(420px,62vh,640px);overflow:auto}
+.side h3{font-size:17px;line-height:1.25}
+.side .kicker{color:var(--soft);font-size:14px}
+.side ul{margin:0;padding-left:18px}
+.side li{margin:4px 0}
+.ctrl{display:flex;flex-wrap:wrap;align-items:center;gap:10px 18px;padding:12px 16px;border-top:1px solid var(--line);grid-column:1/-1;font-size:15px}
+.ctrl input[type=range]{width:min(320px,100%);accent-color:var(--coral);height:32px}
+.ctrl .yr{font:600 22px "Schibsted Grotesk",sans-serif;font-variant-numeric:tabular-nums;min-width:3ch}
+.btn{border:1px solid var(--line);background:var(--bg);border-radius:6px;padding:6px 14px;min-height:40px;cursor:pointer}
+.btn:hover{border-color:var(--ink)}
+.btn[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.legend{display:flex;flex-wrap:wrap;gap:6px;margin:0}
+.chip{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--line);background:var(--bg);border-radius:6px;padding:5px 12px;min-height:36px;cursor:pointer;font-size:15px}
+.chip i{width:11px;height:11px;border-radius:50%;background:var(--c);flex:none}
+.chip[aria-pressed=true]{border-color:var(--c);box-shadow:inset 0 0 0 1px var(--c)}
+.chip .n{color:var(--soft);font-variant-numeric:tabular-nums}
+.side p{margin:0}
+@media(max-width:760px){.net{grid-template-columns:1fr}.side{border-left:0;border-top:1px solid var(--line);max-height:none}.fig{min-height:420px}}
+</style>
+<section class="wrap" id="network" style="padding-bottom:clamp(36px,5vw,64px)">
+  <div class="legend" id="legend" aria-label="Filter by research theme"></div>
+  <div class="net" style="margin-top:12px">
+    <div class="fig" id="fig"><svg id="svg" role="img" aria-label="Network of papers and coauthors"></svg></div>
+    <aside class="side" id="side" aria-live="polite"></aside>
+    <div class="ctrl">
+      <button class="btn" id="play" type="button">Play 2019 to 2026</button>
+      <label for="yr">Up to</label><span class="yr" id="yrv">2026</span>
+      <input type="range" id="yr" min="2019" max="2026" step="1" value="2026">
+      <button class="btn" id="all" type="button" aria-pressed="false">Show one-time coauthors</button>
+    </div>
+  </div>
+</section>
+
+<style>
+.proj{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 40px}
+.pj{display:grid;align-content:start;gap:10px;padding-top:18px;border-top:3px solid var(--c)}
+.pj svg{width:100%;height:auto;max-height:150px}
+.pj svg text{font:13px "Source Sans 3",sans-serif;fill:var(--soft)}
+.pj p{margin:0}
+.pj .meta{font-size:15px;color:var(--soft)}
+.arms{margin:0;padding:0;list-style:none;display:grid;gap:10px}
+.arms li{border-left:3px solid var(--c);padding-left:12px;font-size:16px}
+.draft{font-size:14px;color:var(--soft);font-style:italic}
+.more{display:grid;gap:18px;margin-top:36px;padding:0;list-style:none}
+.more li{border-left:3px solid var(--line);padding:2px 0 2px 14px}
+.more b{font-family:"Schibsted Grotesk",sans-serif;font-weight:600}
+@media(max-width:760px){.proj{grid-template-columns:1fr}}
+</style>
+<section class="band" id="projects"><div class="wrap">
+  <h2>What I'm working on now</h2>
+  <div class="proj">
+    <article class="pj" style="--c:var(--t-isoforms)">
+      <svg viewBox="0 0 420 130" aria-label="A spliced isoform and an isoform that keeps one intron">
+        <g fill="var(--t-lncrna)"><rect x="20" y="22" width="70" height="20" rx="2"/><rect x="170" y="22" width="60" height="20" rx="2"/><rect x="310" y="22" width="80" height="20" rx="2"/></g>
+        <path d="M90 32 Q130 4 170 32 M230 32 Q270 4 310 32" fill="none" stroke="var(--soft)" stroke-width="1.5"/>
+        <text x="20" y="60">spliced isoform, decays</text>
+        <g fill="var(--t-isoforms)"><rect x="20" y="80" width="70" height="20" rx="2"/><rect x="170" y="80" width="60" height="20" rx="2"/><rect x="310" y="80" width="80" height="20" rx="2"/></g>
+        <rect x="230" y="84" width="80" height="12" fill="none" stroke="var(--t-isoforms)" stroke-width="2"/>
+        <line x1="90" y1="90" x2="170" y2="90" stroke="var(--soft)" stroke-width="1.5"/>
+        <path d="M90 90 Q130 118 170 90" fill="none" stroke="var(--soft)" stroke-width="1.5"/>
+        <text x="20" y="124">retained intron, held in the nucleus</text>
+      </svg>
+      <h3>Retained introns as a reservoir of long-lived nuclear RNAs in cancer</h3>
+      <p>How long a transcript lasts can matter as much as how much of it is made. In pluripotent cells we found transcripts that keep one specific intron, sit in stable nuclear ribonucleoprotein complexes and outlast the spliced isoforms of the same gene. I'm testing whether these retained-intron isoforms form a class of long-lived nuclear RNAs in tumour cells, measuring their half-lives directly with 4sU metabolic labelling, an extended chase and total RNA-seq, and mapping the sequence features and RNA-binding proteins behind that persistence. The aim is an open atlas of isoform persistence and a model that predicts it.</p>
+      <ul class="arms">
+        <li><b>Platinum response in high-grade serous ovarian cancer.</b> Platinum adducts stall RNA polymerase II, so a treated cell has to live on RNA it made before the drug. We ask whether long-lived retained-intron isoforms work as a transcriptional backup that helps cells tolerate cisplatin: in ovarian cancer lines with different sensitivity, with antisense oligonucleotides against priority events, and against platinum response and survival in public cohorts and the INCA clinical cohort. <span class="muted">FAPERJ PROFIX-RJ, approved 2026, with a PhD position.</span></li>
+        <li><b>Breast cancer progression.</b> Breast cancer is the one tumour where intron retention drops relative to normal tissue, and the drop tracks progression. <span class="muted">CNPq, with Glória Franco, Clarisse Reis, Carlos Mata-Machado, Ana Paula Miranda and Helen Del Puerto.</span></li>
+      </ul>
+      <p class="meta">2026 onward, led by me at INCA, with Mariana Boroni's lab and Luigi Marchionni (FANTOM6).</p>
+    </article>
+    <div>
+    <article class="pj" style="--c:var(--t-lncrna)">
+      <svg viewBox="0 0 420 130" aria-label="Sashimi-style splice junctions in two conditions">
+        <g fill="var(--ink)"><rect x="20" y="58" width="80" height="18" rx="2"/><rect x="170" y="58" width="70" height="18" rx="2"/><rect x="320" y="58" width="80" height="18" rx="2"/></g>
+        <line x1="100" y1="67" x2="320" y2="67" stroke="var(--soft)" stroke-width="1.5"/>
+        <path d="M100 58 Q135 22 170 58 M240 58 Q280 22 320 58" fill="none" stroke="var(--t-lncrna)" stroke-width="5"/>
+        <path d="M100 76 Q210 136 320 76" fill="none" stroke="var(--t-isoforms)" stroke-width="7"/>
+        <text x="118" y="24">inclusion</text><text x="186" y="122">exon skipping in disease</text>
+      </svg>
+      <h3>Alternative splicing in disease</h3>
+      <p>Disease changes which exons get used, and those switches can rewrite what a gene makes. I map isoform-level changes across infection, cancer and drug response, from unproductive interferon isoforms in SARS-CoV-2 to splicing shifts in flavivirus and Zika infection, and ask which of those isoforms change protein function. The analysis runs on Isoformic, the transcript-level workflow I built during my PhD.</p>
+      <p class="draft">Draft description, to be replaced with the project text.</p>
+    </article>
+    <ul class="more">
+    <li><b>Multi-omic atlas of central nervous system channelopathies</b><br><span class="muted">2026 onward, Pioneer Science at IDOR. Co-led with Erik Aranha Rossi, with Bruno Solano, Marília Zaluar and Zaquer Costa-Ferro. Its first output is <a href="https://iza-mamede.shinyapps.io/NaVscape/">NaVscape</a>, 17 curated SCN1A and SCN2A perturbation datasets with 11 reprocessed through one pipeline; phase 2 tests whether losing one sodium channel shifts exon 5 use in its paralogue, in patient-derived neurons.</span></li>
+    <li><b>RNA modifications in long-read sequencing</b><br><span class="muted">2024 onward, with Glória Franco and Clarisse Reis at UFMG.</span></li>
+  </ul>
+    </div>
+  </div>
+
+</div></section>
+
+<style>
+.pubtools{display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center;margin-bottom:8px}
+.pubtools input{border:1px solid var(--line);background:var(--bg);border-radius:6px;padding:9px 12px;font-size:16px;width:min(340px,100%);min-height:44px}
+.yrg{display:grid;grid-template-columns:72px minmax(0,1fr);gap:0 20px;border-top:1px solid var(--line);padding-top:14px;margin-top:14px}
+.yrg>h3{font-size:22px;font-variant-numeric:tabular-nums;color:var(--soft)}
+.pub{list-style:none;margin:0;padding:0}
+.pub li{padding:0 0 14px 18px;position:relative}
+.pub li::before{content:"";position:absolute;left:0;top:.55em;width:9px;height:9px;border-radius:50%;background:var(--c)}
+.pub .t{font-weight:600}
+.pub .a{font-size:15px;color:var(--soft)}
+.pub .a b{color:var(--ink);font-weight:600}
+.tag{display:inline-block;font-size:13px;border:1px solid var(--line);border-radius:6px;padding:0 6px;margin-left:6px;white-space:nowrap;color:var(--soft)}
+.tag.first{border-color:var(--coral);color:var(--coral)}
+.tag.corr{border-color:var(--ink);color:var(--ink)}
+@media(max-width:600px){.yrg{grid-template-columns:1fr}.yrg>h3{margin-bottom:8px}}
+</style>
+<section class="band" id="publications"><div class="wrap">
+  <h2>Publications</h2>
+  <div class="pubtools">
+    <input type="search" id="q" placeholder="Search title, journal or coauthor" aria-label="Search publications">
+    <span class="muted" id="pubcount"></span>
+  </div>
+  <div id="pubs"></div>
+</div></section>
+
+<style>
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 56px}
+.tl{list-style:none;margin:0;padding:0}
+.tl li{display:grid;grid-template-columns:7.5em minmax(0,1fr);gap:12px;padding:9px 0;border-bottom:1px solid var(--line)}
+.tl .y{font:600 15px "Schibsted Grotesk",sans-serif;font-variant-numeric:tabular-nums;color:var(--soft);white-space:nowrap}
+.tl small{display:block;color:var(--soft);font-size:15px}
+@media(max-width:760px){.two{grid-template-columns:1fr}}
+</style>
+<section class="band" id="path"><div class="wrap two">
+  <div>
+    <h2>Path</h2>
+    <ul class="tl">
+      <li><span class="y">2026 to now</span><span>Senior postdoctoral researcher, INCA, Rio de Janeiro<small>Laboratory of Bioinformatics and Computational Biology, with Mariana Boroni</small></span></li>
+      <li><span class="y">2026 to now</span><span>Pioneer Science<small>D'Or Institute for Research and Education (IDOR); co-lead of the CNS channelopathy atlas with Erik Aranha Rossi</small></span></li>
+      <li><span class="y">2023 to 2026</span><span>Consulting bioinformatician, The Rockefeller University<small>Laboratory of Mucosal Immunology</small></span></li>
+      <li><span class="y">2022 to 2026</span><span>PhD, Biochemistry and Immunology, UFMG<small>Advisor Glória Franco, co-advisor Paulo Amaral; sandwich period at Rockefeller with Daniel Mucida</small></span></li>
+      <li><span class="y">2021 to 2022</span><span>MSc, Biochemistry and Immunology, UFMG<small>lncRNA isoforms in the response to metformin, with Glória Franco</small></span></li>
+      <li><span class="y">2017 to 2021</span><span>BSc, Biological Sciences, UFMG<small>Undergraduate research in pharmacogenomics</small></span></li>
+    </ul>
+  </div>
+  <div>
+    <h2>Community and writing</h2>
+    <ul class="tl">
+      <li><span class="y">2025 to now</span><span>Bioconductor Community Advisory Board (CAB)</span></li>
+      <li><span class="y">2024</span><span>Certified Carpentries instructor</span></li>
+      <li><span class="y">2023 to 2025</span><span>Editorial board, Revista BIOINFO<small>Bioinformatics science communication in Portuguese</small></span></li>
+      <li><span class="y">Writing</span><span><a href="https://doi.org/10.1016/j.tibs.2026.10.002">Voices across the Americas: making space for opportunity</a>, Trends in Biochemical Sciences, 2026<small><a href="https://bioinfo.com.br/o-problema-da-nomeacao-dos-genes/">O problema da nomeação dos genes</a>, BIOINFO, 2023</small></span></li>
+    </ul>
+  </div>
+</div></section>
+
+<style>
+.who{font-weight:600}
+.tl .st{display:inline-block;font-size:13px;color:var(--soft);border:1px solid var(--line);border-radius:6px;padding:0 6px;margin-left:6px;white-space:nowrap}
+.tl .st.on{border-color:var(--coral);color:var(--coral)}
+</style>
+<section class="band" id="teaching"><div class="wrap two">
+  <div>
+    <h2>Mentoring</h2>
+    <ul class="tl">
+      <li><span class="y">2026 to now</span><span><span class="who">Emanuele Tadeu Pozzolini</span><span class="st on">PhD co-supervisor</span><small>Cellular and spatial heterogeneity of endometriosis compared with endometrial cancer. Pathology, UFMG</small></span></li>
+      <li><span class="y">2025 to now</span><span><span class="who">Ana Paula Gomes dos Santos Miranda</span><span class="st on">PhD co-supervisor</span><small>SOX2 and SOX3 in breast cancer cell lines, bioinformatics and functional studies. Pathology, UFMG, CAPES</small></span></li>
+      <li><span class="y">2026 to now</span><span><span class="who">Bárbara Marinho</span><span class="st on">MSc co-supervisor</span><small>MetaVolcanoR, meta-analysis and visualization of differential abundance across transcriptomic and proteomic studies. Bioinformatics, UFMG, FAPEMIG</small></span></li>
+      <li><span class="y">2025 to now</span><span><span class="who">Clarisse Rezende Reis</span><span class="st on">MSc co-supervisor</span><small>Alternative splicing in encephalitic flavivirus infections. Biochemistry and Immunology, UFMG, FAPEMIG</small></span></li>
+      <li><span class="y">2026 to now</span><span><span class="who">Heitor Azanha Romero Muglia</span><span class="st on">Undergraduate research</span><small>Transcriptional profile of clear cell endometrial carcinoma from bulk RNA-seq. INCA</small></span></li>
+      <li><span class="y">2025</span><span><span class="who">Bárbara Marinho</span><span class="st">Undergraduate research</span><small>Trypanosomatid research in Brazil, regional and temporal trends. UFMG, CNPq; <a href="https://doi.org/10.1590/0074-02760250098">published in 2026</a></small></span></li>
+      <li><span class="y">2024</span><span><span class="who">Ana Gabrielle Batista de Melo</span><span class="st">Undergraduate thesis</span><small>Differentially expressed transcripts in metformin-treated hepatocytes. UFMG, CNPq</small></span></li>
+    </ul>
+  </div>
+  <div>
+    <h2>Courses</h2>
+    <ul class="tl">
+      <li><span class="y">2026</span><span>Do bulk ao single-cell: RNA-seq analysis in practice<small>Organiser and instructor, IDOR São Paulo, through Pioneer Science. Three days of lectures and hands-on analysis; 38 applications for 19 places, from 15 research groups. Guest talks by Paulo Amaral, Nayara Tessarollo and Adriana Simizo</small></span></li>
+      <li><span class="y">2025</span><span>Microbiome analysis with R/Bioconductor<small>Co-taught with Leo Lahti and João Paulo P. de Almeida, UFMG Bioinformatics graduate program</small></span></li>
+      <li><span class="y">2024</span><span>Tidy single-cell analysis<small>UFMG Bioinformatics graduate program</small></span></li>
+      <li><span class="y">2020 to 2022</span><span>UFMG Summer Course in Bioinformatics<small>Organiser of the fourth and fifth editions</small></span></li>
+      <li><span class="y">2020</span><span>Transcriptomics and Data visualization in R<small>Teaching assistant, short courses</small></span></li>
+    </ul>
+  </div>
+</div></section>
+
+<section class="band" id="recognition"><div class="wrap two">
+  <div>
+    <h2>Recognition</h2>
+    <ul class="tl">
+      <li><span class="y">2026</span><span>Young Geneticist Award, Brazilian Society of Genetics</span></li>
+      <li><span class="y">2025</span><span>Best Poster Award, Brazilian Society of Biochemistry and Molecular Biology<small>Transcriptome and epitranscriptome of Zika virus infection in glioblastoma</small></span></li>
+      <li><span class="y">2025</span><span>Best poster, Brazilian Society of Virology<small>Meta-transcriptomic evidence for CHIKV-driven splicing modulation</small></span></li>
+      <li><span class="y">2025</span><span>Honourable mention and oral presentation, Brazilian Society of Genetics</span></li>
+      <li><span class="y">2024</span><span>Young Scientist Award in Life Sciences, Brazilian Society of Biochemistry and Molecular Biology</span></li>
+      <li><span class="y">2023</span><span>Honourable mention, Darcy Fontoura Ribeiro Prize, Brazilian Society of Genetics</span></li>
+      <li><span class="y">2020</span><span>Best poster in Network Biology, AB3C, for txGeneNetwork</span></li>
+      <li><span class="y">2019</span><span>Angitec Award, International Symposium of Vasoactive Peptides</span></li>
+    </ul>
+  </div>
+  <div>
+    <h2>Software</h2>
+    <ul class="tl">
+      <li><span class="y">Isoformic</span><span>Transcript-level interpretation of RNA-seq: differential isoform usage, functional annotation and plots in one workflow.<small><a href="https://doi.org/10.1093/nargab/lqaf176">NAR Genomics and Bioinformatics, 2025</a> and the <a href="https://github.com/luciorq/isoformic/">code on GitHub</a></small></span></li>
+      <li><span class="y">NaVscape</span><span>Curated, uniformly reprocessed transcriptomic resource for SCN1A- and SCN2A-related disorders, with an interactive Shiny app.<small><a href="https://iza-mamede.shinyapps.io/NaVscape/">Open the app</a>, read the <a href="https://zenodo.org/records/22029743">preprint on Zenodo</a> or see the <a href="https://github.com/iza-mcac/NaVscape">code on GitHub</a></small></span></li>
+      <li><span class="y">tidyomics</span><span>Contributor to the tidyomics ecosystem for omic data analysis in R.<small><a href="https://doi.org/10.1038/s41592-024-02299-2">Nature Methods, 2024</a></small></span></li>
+    </ul>
+    <h2 style="margin-top:36px">Travel fellowships</h2>
+    <p class="muted" style="margin:0">BioC2021 and BioC2023 (Bioconductor), CSHL Biological Data Science 2022, two Keystone Symposia in 2021, and CABANA SCS2021.</p>
+  </div>
+</div></section>
+
+<style>
+footer{border-top:1px solid var(--line);padding-block:clamp(32px,5vw,56px)}
+footer .wrap{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:20px 48px}
+footer h2{margin-bottom:10px}
+footer p{margin:0 0 8px}
+@media(max-width:760px){footer .wrap{grid-template-columns:1fr}}
+</style>
+<footer id="contact"><div class="wrap">
+  <div>
+    <h2>Get in touch</h2>
+    <p>I'm glad to hear about collaborations on isoforms, splicing and non-coding RNA, and about teaching R and Bioconductor.</p>
+    <p>Email: <a href="mailto:izabela.mamede@ensino.inca.gov.br">izabela.mamede@ensino.inca.gov.br</a></p>
+  </div>
+  <div class="muted" style="font-size:15px">
+    <p>Instituto Nacional de Câncer, Rio de Janeiro, Brazil</p>
+    <p>Publication data from PubMed and the Lattes CV, updated December 2026.</p>
+  </div>
+</div></footer>
+
+<script src="data.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.8.5/d3.min.js"></script>
+<script>
+{
+const S = window.SITE || {PAPERS:[], PEOPLE:[]};
+const THEMES = [
+  ['isoforms','Isoforms and splicing'],['lncrna','Long non-coding RNAs'],['tools','Tools and pipelines'],['singlecell','Single-cell immunology'],
+  ['pregnancy','Preeclampsia and pharmacogenomics'],['mirna','microRNAs'],['virus','Viruses'],['other','Other omics collaborations']];
+const TNAME = Object.fromEntries(THEMES);
+const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const tc = t => `var(--t-${t})`;
+const href = p => p.doi ? 'https://doi.org/' + p.doi : (p.url || '#');
+const ME = 'Izabela Mamede';
+const QUIET = new Set(['Marcelo R Luizon', 'Karina Braga Gomes', 'Valeria C Sandrim']);
+const ANCHOR = {'Daniel Mucida': [-.34, -.18], 'John L Rinn': [-.28, .3], 'Glória Regina Franco': [.26, .14], 'Thomaz Luscher-Dias': [.38, -.1], 'Paulo P Amaral': [.1, .3], 'Helder Nakaya': [.36, .42], 'Bruno Solano': [.4, -.2], 'i-idor': [.02, -.36], 'i-bioc': [-.22, -.3]};
+const ANCHOR_NARROW = {'Daniel Mucida': [-.25, -.34], 'John L Rinn': [-.22, .4], 'Bruno Solano': [.3, -.44], 'Paulo P Amaral': [.24, .4], 'Helder Nakaya': [-.3, .1], 'Glória Regina Franco': [.18, .2], 'i-idor': [-.22, -.3], 'i-bioc': [.3, .14]};
+const FEATURED = new Set(['Daniel Mucida', 'John L Rinn', 'Bruno Solano', 'Helder Nakaya', 'Paulo P Amaral']);
+let narrow = false;
+const INITS = [
+  {id: 'i-idor', name: 'Pioneer Science', short: 'Pioneer Science', year: 2025, papers: ['navscape', '41347231', '42139069', '42531721', '42855279'],
+   text: 'Pioneer Science, the initiative of the D\'Or Institute for Research and Education (IDOR). I co-lead a multi-omic atlas of central nervous system channelopathies there with Erik Aranha Rossi, Bruno Solano, Marília Zaluar and Zaquer Costa-Ferro; its first output is NaVscape.',
+   linked: 'Papers from the initiative or carrying my IDOR affiliation'},
+  {id: 'i-bioc', name: 'Bioconductor CAB', short: 'Bioconductor', year: 2025, papers: ['38877315'],
+   text: 'Member of the Bioconductor Community Advisory Board since 2025. Bioconductor has been home base since BioC2021 and BioC2023 fellowships, through the tidyomics ecosystem and teaching R/Bioconductor courses.',
+   linked: 'Related paper'}];
+const nameOf = i => i < 0 ? ME : S.PEOPLE[i].name;
+const st = {year: 2026, all: false, theme: null, sel: null, q: ''};
+
+/* legend chips double as filters for the network and the list */
+const legend = document.getElementById('legend');
+const cnt = t => S.PAPERS.filter(p => p.theme === t).length;
+legend.innerHTML = THEMES.map(([k, l]) => `<button class="chip" type="button" data-t="${k}" style="--c:${tc(k)}" aria-pressed="false"><i></i>${esc(l)} <span class="n">${cnt(k)}</span></button>`).join('');
+legend.addEventListener('click', e => {
+  const b = e.target.closest('.chip'); if (!b) return;
+  st.theme = st.theme === b.dataset.t ? null : b.dataset.t;
+  legend.querySelectorAll('.chip').forEach(c => c.setAttribute('aria-pressed', c.dataset.t === st.theme));
+  st.sel = null; update(); renderPubs();
+});
+
+/* ---------- publication list ---------- */
+function authorLine(p) {
+  const n = p.authors.length, mi = p.authors.indexOf(-1);
+  const fmt = i => i < 0 ? `<b>${ME}</b>` : esc(nameOf(i));
+  if (n <= 8) return p.authors.map(fmt).join(', ');
+  const keep = new Set([0, 1, 2, mi, n - 1]);
+  let out = [], last = -1;
+  [...keep].sort((a, b) => a - b).forEach(k => { if (last >= 0 && k > last + 1) out.push('…'); out.push(fmt(p.authors[k])); last = k; });
+  return out.join(', ');
+}
+function renderPubs() {
+  const q = st.q.toLowerCase();
+  const list = S.PAPERS.filter(p => (!st.theme || p.theme === st.theme) &&
+    (!q || (p.title + ' ' + p.journal + ' ' + p.authors.map(nameOf).join(' ')).toLowerCase().includes(q)));
+  const years = [...new Set(list.map(p => p.year))].sort((a, b) => b - a);
+  document.getElementById('pubcount').textContent = `${list.length} of ${S.PAPERS.length} papers` + (st.theme ? `, ${TNAME[st.theme]}` : '');
+  document.getElementById('pubs').innerHTML = years.length ? years.map(y => `<div class="yrg"><h3>${y}</h3><ul class="pub">${
+    list.filter(p => p.year === y).map(p => `<li style="--c:${tc(p.theme)}"><a class="t" href="${esc(href(p))}">${esc(p.title)}</a>${p.first ? '<span class="tag first">First author</span>' : ''}${p.corresponding ? '<span class="tag corr">Corresponding author</span>' : ''}${p.preprint ? '<span class="tag">Preprint</span>' : ''}<div class="a">${authorLine(p)}. <i>${esc(p.journal)}</i>, ${p.year}.</div></li>`).join('')
+  }</ul></div>`).join('') : '<p class="muted">No papers match. Clear the search or the theme filter.</p>';
+}
+document.getElementById('q').addEventListener('input', e => { st.q = e.target.value; renderPubs(); });
+renderPubs();
+
+/* ---------- network ---------- */
+const side = document.getElementById('side');
+const svgEl = document.getElementById('svg');
+const fig = document.getElementById('fig');
+if (!window.d3) { side.innerHTML = '<p>The network needs the D3 library, which did not load. The publication list below still works.</p>'; }
+else {
+const svg = d3.select(svgEl);
+const gL = svg.append('g'), gN = svg.append('g'), gT = svg.append('g');
+let W = 800, H = 560;
+const meNode = {id: 'me', kind: 'me', fx: 0, fy: 0};
+const pNodes = S.PAPERS.map((p, i) => ({id: 'p' + p.pmid, kind: 'paper', p, i}));
+const aNodes = S.PEOPLE.map((a, i) => ({id: 'a' + i, kind: 'person', a, i, papers: []}));
+pNodes.forEach(n => n.p.authors.forEach(ai => { if (ai >= 0) aNodes[ai].papers.push(n); }));
+aNodes.forEach(a => { a.quiet = QUIET.has(a.a.name); a.feat = FEATURED.has(a.a.name); a.key = a.a.name; });
+const iNodes = INITS.map(it => ({id: it.id, kind: 'init', it, key: it.id, papers: pNodes.filter(n => it.papers.includes(n.p.pmid))}));
+const labelled = d => d.kind === 'me' || d.kind === 'init' || (d.kind === 'person' && (d.feat || (!narrow && d.shown >= 4 && !d.quiet)));
+const anc = d => (narrow ? ANCHOR_NARROW : ANCHOR)[d.key];
+const sim = d3.forceSimulation().velocityDecay(.35)
+  .force('charge', d3.forceManyBody().strength(d => d.kind === 'paper' ? -140 : -60).distanceMax(380))
+  .force('link', d3.forceLink().id(d => d.id).distance(l => l.source.kind === 'me' ? (l.target.kind === 'init' ? Math.max(70, Math.min(W, H) * .2) : Math.max(90, Math.min(W, H) * .3)) : l.init ? 90 : 40).strength(l => l.source.kind === 'me' ? .3 : .55))
+  .force('collide', d3.forceCollide(d => r(d) + (labelled(d) ? 10 : 3)))
+  .force('x', d3.forceX().x(d => anc(d) ? anc(d)[0] * W : 0).strength(d => anc(d) ? .8 : .012)).force('y', d3.forceY().y(d => anc(d) ? anc(d)[1] * H : 0).strength(d => anc(d) ? .8 : .02))
+  .on('tick', tick);
+let nodes = [], links = [], vis = new Set();
+function r(d) { return d.kind === 'me' ? 15 : d.kind === 'init' ? 11 : d.kind === 'paper' ? 7 : 3.5 + Math.min(d.shown, 8) * 1.1; }
+function compute() {
+  const vp = pNodes.filter(n => n.p.year <= st.year && (!st.theme || n.p.theme === st.theme));
+  const vpSet = new Set(vp);
+  const va = aNodes.filter(a => { a.shown = a.papers.filter(n => vpSet.has(n)).length; return a.shown >= (st.all || a.feat ? 1 : 2); });
+  const vaSet = new Set(va);
+  const vi = iNodes.filter(i => i.it.year <= st.year);
+  nodes = [meNode, ...vi, ...vp, ...va];
+  links = [...vi.map(i => ({source: meNode, target: i})),
+           ...vi.flatMap(i => i.papers.filter(n => vpSet.has(n)).map(n => ({source: i, target: n, init: true}))),
+           ...vp.map(n => ({source: meNode, target: n})),
+           ...vp.flatMap(n => n.p.authors.filter(ai => ai >= 0 && vaSet.has(aNodes[ai])).map(ai => ({source: n, target: aNodes[ai]})))];
+  nodes.forEach(n => { if (n.x == null) { if (anc(n)) { n.x = anc(n)[0] * W; n.y = anc(n)[1] * H; } else { const a = Math.random() * 6.283; n.x = Math.cos(a) * 160; n.y = Math.sin(a) * 160; } } });
+  vis = new Set(nodes);
+}
+let lkSel, ndSel, txSel;
+function update() {
+  compute();
+  lkSel = gL.selectAll('line').data(links, l => l.source.id + '>' + l.target.id).join('line').attr('class', l => 'lk' + (l.source.kind === 'me' ? ' me' : '') + (l.init ? ' init' : ''));
+  ndSel = gN.selectAll('circle').data(nodes, d => d.id).join(enter => enter.append('circle').attr('class', 'nd').attr('tabindex', 0)
+      .on('mouseenter', (e, d) => { if (!st.sel) show(d, true); }).on('mouseleave', () => { if (!st.sel) show(null); })
+      .on('click', (e, d) => { st.sel = st.sel === d ? null : d; show(st.sel); })
+      .on('keydown', (e, d) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); st.sel = d; show(d); } })
+      .call(d3.drag().on('start', (e, d) => { if (!e.active) sim.alphaTarget(.2).restart(); d.fx = d.x; d.fy = d.y; })
+        .on('drag', (e, d) => { d.fx = e.x; d.fy = e.y; })
+        .on('end', (e, d) => { if (!e.active) sim.alphaTarget(0); if (d.kind !== 'me') { d.fx = null; d.fy = null; } })))
+    .attr('r', r)
+    .attr('fill', d => d.kind === 'paper' ? tc(d.p.theme) : d.kind === 'me' ? 'var(--coral)' : d.kind === 'init' ? 'var(--panel)' : 'var(--bg)')
+    .attr('stroke', d => d.kind === 'person' ? '#ff5a5a' : d.kind === 'init' ? 'var(--ink)' : d.kind === 'paper' && d.p.first ? 'var(--ink)' : 'var(--bg)')
+    .attr('stroke-width', d => d.kind === 'person' ? (d.feat ? 3 : 1.6) : d.kind === 'init' ? 3.5 : d.kind === 'paper' && d.p.first ? 2 : 1.5)
+    .attr('aria-label', d => d.kind === 'paper' ? d.p.title : d.kind === 'person' ? d.a.name : d.kind === 'init' ? d.it.name : ME);
+  const lab = nodes.filter(labelled);
+  txSel = gT.selectAll('text').data(lab, d => d.id).join('text').attr('class', d => d.kind === 'init' || d.feat ? 'it' : null)
+    .text(d => d.kind === 'me' ? 'Izabela' : d.kind === 'init' ? (narrow ? d.it.short : d.it.name) : d.a.name.replace(/ [A-Z]( [A-Z])? /, ' ')).each(d => { d.lw = null; });
+  sim.nodes(nodes); sim.force('link').links(links); sim.alpha(.7).restart();
+  show(st.sel && vis.has(st.sel) ? st.sel : (st.sel = null));
+}
+function tick() {
+  const m = 14;
+  nodes.forEach(d => { d.x = Math.max(-W / 2 + m, Math.min(W / 2 - m, d.x)); d.y = Math.max(-H / 2 + m, Math.min(H / 2 - m, d.y)); });
+  lkSel.attr('x1', l => l.source.x).attr('y1', l => l.source.y).attr('x2', l => l.target.x).attr('y2', l => l.target.y);
+  ndSel.attr('cx', d => d.x).attr('cy', d => d.y);
+  txSel.each(function (d) {
+    if (d.lw == null) d.lw = this.getComputedTextLength() || 80;
+    const roomR = W / 2 - d.x - r(d) - 8, roomL = d.x + W / 2 - r(d) - 8;
+    if (d.lw > roomR && d.lw > roomL) {
+      const cx = Math.max(-W / 2 + d.lw / 2 + 4, Math.min(W / 2 - d.lw / 2 - 4, d.x));
+      this.setAttribute('x', cx); this.setAttribute('y', d.y + r(d) + 16); this.setAttribute('text-anchor', 'middle'); return;
+    }
+    const left = d.lw > roomR ? true : d.lw > roomL ? false : d.x < -8;
+    this.setAttribute('x', left ? d.x - r(d) - 4 : d.x + r(d) + 4); this.setAttribute('y', d.y + 4); this.setAttribute('text-anchor', left ? 'end' : 'start');
+  });
+}
+function neighbours(d) {
+  const s = new Set([d]);
+  links.forEach(l => { if (l.source === d) s.add(l.target); if (l.target === d) s.add(l.source); });
+  if (d.kind === 'me') nodes.forEach(n => s.add(n));
+  return s;
+}
+function show(d, hover) {
+  if (!d) {
+    ndSel && ndSel.classed('dim', false); lkSel && lkSel.classed('dim', false); txSel && txSel.classed('dim', false);
+    const np = nodes.filter(n => n.kind === 'paper').length, na = aNodes.filter(a => a.shown >= 1).length;
+    side.innerHTML = `<h3>${np} papers and ${na} coauthors by ${st.year}</h3><p>Each filled dot is a paper, coloured by theme. Each coral ring is a coauthor${st.all ? '' : ' I have published with more than once'}, and the dark rings are initiatives I'm part of. Almost no one here reached me directly.</p>
+      ${aNodes.some(a => a.feat && a.shown) ? `<p>Key collaborators: ${aNodes.filter(a => a.feat && a.shown).map(a => `<b>${esc(a.a.name.replace(/ [A-Z] /, ' '))}</b> <span class="muted">(${esc(a.a.inst)})</span>`).join(', ').replace(/, ([^,]*)$/, ' and $1')}.</p>` : ''}<p>Biggest hubs so far:</p><ul>${aNodes.filter(a => a.shown && !a.quiet && !a.feat).sort((a, b) => b.shown - a.shown).slice(0, 5).map(a => `<li>${esc(a.a.name)} <span class="muted">${a.shown}</span></li>`).join('')}</ul>
+      <p class="kicker">Move the years to watch it grow, or click a paper or a person. Papers with a dark outline are first-author.</p>`;
+    return;
+  }
+  const nb = neighbours(d);
+  ndSel.classed('dim', n => !nb.has(n)); txSel.classed('dim', n => !nb.has(n));
+  lkSel.classed('dim', l => !(nb.has(l.source) && nb.has(l.target) && (l.source === d || l.target === d || d.kind === 'me')));
+  if (d.kind === 'paper') {
+    const p = d.p;
+    side.innerHTML = `<p class="kicker" style="color:${tc(p.theme)}">${esc(TNAME[p.theme])}</p><h3><a href="${esc(href(p))}">${esc(p.title)}</a></h3>
+      <p class="kicker"><i>${esc(p.journal)}</i>, ${p.year}.${p.first ? ' First author.' : ''}${p.corresponding ? ' Corresponding author.' : ''}${p.preprint ? ' Preprint.' : ''}</p><p style="margin:0">${authorLine(p)}</p>`;
+  } else if (d.kind === 'person') {
+    const ps = d.papers.filter(n => vis.has(n)).sort((a, b) => a.p.year - b.p.year);
+    side.innerHTML = `<h3>${esc(d.a.name)}</h3><p class="kicker">${esc(d.a.inst)}. ${ps.length} shared paper${ps.length > 1 ? 's' : ''}, first in ${ps[0] ? ps[0].p.year : ''}.</p>
+      <ul>${ps.map(n => `<li><a href="${esc(href(n.p))}">${esc(n.p.title)}</a> <span class="muted">${n.p.year}</span></li>`).join('')}</ul>`;
+  } else if (d.kind === 'init') {
+    const ps = d.papers.filter(n => vis.has(n));
+    side.innerHTML = `<h3>${esc(d.it.name)}</h3><p>${esc(d.it.text)}</p>${ps.length ? `<p class="kicker">${esc(d.it.linked)}:</p><ul>${ps.map(n => `<li><a href="${esc(href(n.p))}">${esc(n.p.title)}</a> <span class="muted">${n.p.year}</span></li>`).join('')}</ul>` : ''}`;
+  } else {
+    side.innerHTML = `<h3>Izabela Mamede</h3><p class="kicker">At the centre because she is on every paper.</p>`;
+  }
+  if (!hover) side.insertAdjacentHTML('beforeend', '<button class="btn" type="button" id="clr">Clear selection</button>');
+}
+side.addEventListener('click', e => { if (e.target.id === 'clr') { st.sel = null; show(null); } });
+svg.on('click', e => { if (e.target === svgEl) { st.sel = null; show(null); } });
+const resize = () => { W = fig.clientWidth; H = fig.clientHeight; const nw = W < 520, flip = nw !== narrow; narrow = nw; sim.force('x').x(d => anc(d) ? anc(d)[0] * W : 0); sim.force('y').y(d => anc(d) ? anc(d)[1] * H : 0); if (flip && txSel) update(); svg.attr('viewBox', [-W / 2, -H / 2, W, H]); sim.force('collide').radius(d => r(d) + (labelled(d) ? 10 : W < 520 ? 2 : 3)); sim.force('link').distance(l => l.source.kind === 'me' ? (l.target.kind === 'init' ? Math.max(70, Math.min(W, H) * .2) : Math.max(90, Math.min(W, H) * .3)) : l.init ? 90 : 40); sim.alpha(.3).restart(); };
+const ro = new ResizeObserver(resize); ro.observe(fig); resize();
+
+const yr = document.getElementById('yr'), yrv = document.getElementById('yrv'), play = document.getElementById('play'), all = document.getElementById('all');
+const setYear = y => { st.year = y; yr.value = y; yrv.textContent = y; update(); };
+yr.addEventListener('input', () => setYear(+yr.value));
+all.addEventListener('click', () => { st.all = !st.all; all.setAttribute('aria-pressed', st.all); update(); });
+let timer = null;
+play.addEventListener('click', () => {
+  if (timer) { clearInterval(timer); timer = null; play.textContent = 'Play 2019 to 2026'; return; }
+  let y = 2019; setYear(y); play.textContent = 'Stop';
+  timer = setInterval(() => { y++; if (y > 2026) { clearInterval(timer); timer = null; play.textContent = 'Play 2019 to 2026'; return; } setYear(y); }, 1300);
+});
+update();
+}
+}
+</script>
+</body>
+</html>
