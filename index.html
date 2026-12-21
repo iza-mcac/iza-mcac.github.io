@@ -337,7 +337,7 @@ const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>'
 const tc = t => `var(--t-${t})`;
 const href = p => p.doi ? 'https://doi.org/' + p.doi : (p.url || '#');
 const ME = 'Izabela Mamede';
-const QUIET = new Set(['Marcelo R Luizon', 'Karina Braga Gomes', 'Valeria C Sandrim', 'Lívia Cristina Ribeiro Teixeira', 'Juliana de O Cruz']);
+const QUIET = new Set(['Marcelo R Luizon', 'Karina Braga Gomes', 'Valeria C Sandrim']);
 const ANCHOR = {'Daniel Mucida': [-.38, -.14], 'John L Rinn': [-.28, .3], 'Glória Regina Franco': [.26, .14], 'Thomaz Luscher-Dias': [.38, -.1], 'Paulo P Amaral': [.1, .3], 'Helder Nakaya': [.36, .42], 'Bruno Solano': [.4, -.2], 'Luigi Marchionni': [-.36, .1], 'i-idor': [.06, -.36], 'i-bioc': [-.14, -.42]};
 const ANCHOR_NARROW = {'Daniel Mucida': [-.25, -.34], 'Luigi Marchionni': [.26, .02], 'John L Rinn': [-.22, .4], 'Bruno Solano': [.3, -.44], 'Paulo P Amaral': [.24, .4], 'Helder Nakaya': [-.3, .1], 'Glória Regina Franco': [.18, .2], 'i-idor': [-.22, -.3], 'i-bioc': [.3, .14]};
 const FEATURED = new Set(['Daniel Mucida', 'Luigi Marchionni', 'John L Rinn', 'Bruno Solano', 'Helder Nakaya', 'Paulo P Amaral']);
