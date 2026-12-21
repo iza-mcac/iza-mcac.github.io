@@ -474,7 +474,7 @@ function show(d, hover) {
     ndSel && ndSel.classed('dim', false); lkSel && lkSel.classed('dim', false); txSel && txSel.classed('dim', false);
     const np = nodes.filter(n => n.kind === 'paper').length, na = aNodes.filter(a => a.shown >= 1).length;
     side.innerHTML = `<h3>${np} papers and ${na} coauthors by ${st.year}</h3><p>Each filled dot is a paper, coloured by theme. Each coral ring is a coauthor${st.all ? '' : ' I have published with more than once'}, and the dark rings are initiatives I'm part of. Almost no one here reached me directly.</p>
-      ${aNodes.some(a => a.feat && a.shown) ? `<p>Key collaborators: ${aNodes.filter(a => a.feat && a.shown).map(a => `<b>${esc(a.a.name.replace(/ [A-Z] /, ' '))}</b> <span class="muted">(${esc(a.a.inst)})</span>`).join(', ').replace(/, ([^,]*)$/, ' and $1')}.</p>` : ''}<p>Biggest hubs so far:</p><ul>${aNodes.filter(a => a.shown && !a.quiet && !a.feat).sort((a, b) => b.shown - a.shown).slice(0, 5).map(a => `<li>${esc(a.a.name)} <span class="muted">${a.shown}</span></li>`).join('')}</ul>
+      ${aNodes.some(a => a.feat && a.shown) ? `<p>Key collaborators: ${aNodes.filter(a => a.feat && a.shown).map(a => `<b>${esc(a.a.name.replace(/ [A-Z] /, ' '))}</b> <span class="muted">(${esc(a.a.inst)})</span>`).join(', ').replace(/, ([^,]*)$/, ' and $1')}.</p>` : ''}
       <p class="kicker">Move the years to watch it grow, or click a paper or a person. Papers with a dark outline are first-author.</p>`;
     return;
   }
