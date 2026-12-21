@@ -133,7 +133,6 @@ nav .links a:hover{color:var(--ink)}
 .pj .meta{font-size:15px;color:var(--soft)}
 .arms{margin:0;padding:0;list-style:none;display:grid;gap:10px}
 .arms li{border-left:3px solid var(--c);padding-left:12px;font-size:16px}
-.draft{font-size:14px;color:var(--soft);font-style:italic}
 .more{display:grid;gap:18px;margin-top:36px;padding:0;list-style:none}
 .more li{border-left:3px solid var(--line);padding:2px 0 2px 14px}
 .more b{font-family:"Schibsted Grotesk",sans-serif;font-weight:600}
@@ -154,7 +153,7 @@ nav .links a:hover{color:var(--ink)}
         <text x="20" y="124">retained intron, held in the nucleus</text>
       </svg>
       <h3>Retained introns as a reservoir of long-lived nuclear RNAs in cancer</h3>
-      <p>How long a transcript lasts can matter as much as how much of it is made. In pluripotent cells we found transcripts that keep one specific intron, sit in stable nuclear ribonucleoprotein complexes and outlast the spliced isoforms of the same gene. I'm testing whether these retained-intron isoforms form a class of long-lived nuclear RNAs in tumour cells, measuring their half-lives directly with 4sU metabolic labelling, an extended chase and total RNA-seq, and mapping the sequence features and RNA-binding proteins behind that persistence. The aim is an open atlas of isoform persistence and a model that predicts it.</p>
+      <p>How long a transcript lasts can matter as much as how much of it is made. Sedimenting nuclear extracts of pluripotent cells, we found transcripts that keep one specific intron, sit in stable nuclear ribonucleoprotein complexes and outlast the spliced isoforms of the same gene (<a href="https://doi.org/10.1101/gr.280431.125"><i>Genome Research</i>, 2025</a>, with Paulo Amaral, Glória Franco and John Rinn). I'm testing whether these retained-intron isoforms form a class of long-lived nuclear RNAs in tumour cells, measuring their half-lives directly with 4sU metabolic labelling, an extended chase and total RNA-seq, and mapping the sequence features and RNA-binding proteins behind that persistence. The aim is an open atlas of isoform persistence and a model that predicts it.</p>
       <ul class="arms">
         <li><b>Platinum response in high-grade serous ovarian cancer.</b> Platinum adducts stall RNA polymerase II, so a treated cell has to live on RNA it made before the drug. We ask whether long-lived retained-intron isoforms work as a transcriptional backup that helps cells tolerate cisplatin: in ovarian cancer lines with different sensitivity, with antisense oligonucleotides against priority events, and against platinum response and survival in public cohorts and the INCA clinical cohort. <span class="muted">FAPERJ PROFIX-RJ, approved 2026, with a PhD position.</span></li>
         <li><b>Breast cancer progression.</b> Breast cancer is the one tumour where intron retention drops relative to normal tissue, and the drop tracks progression. <span class="muted">CNPq, with Glória Franco, Clarisse Reis, Carlos Mata-Machado, Ana Paula Miranda and Helen Del Puerto.</span></li>
@@ -171,12 +170,16 @@ nav .links a:hover{color:var(--ink)}
         <text x="118" y="24">inclusion</text><text x="186" y="122">exon skipping in disease</text>
       </svg>
       <h3>Alternative splicing in disease</h3>
-      <p>Disease changes which exons get used, and those switches can rewrite what a gene makes. I map isoform-level changes across infection, cancer and drug response, from unproductive interferon isoforms in SARS-CoV-2 to splicing shifts in flavivirus and Zika infection, and ask which of those isoforms change protein function. The analysis runs on Isoformic, the transcript-level workflow I built during my PhD.</p>
-      <p class="draft">Draft description, to be replaced with the project text.</p>
+      <p>Disease can change which exons a gene uses without changing how much of the gene is made, and gene-level analyses miss that. I follow these switches transcript by transcript in infection and neurological disease.</p>
+      <ul class="arms">
+        <li><b>Viral infection.</b> SARS-CoV-2 pushes interferon, MHC class I and splicing-machinery genes toward unproductive isoforms that cannot make protein (<a href="https://doi.org/10.3390/ijms25115671"><i>IJMS</i>, 2024</a>). In Zika virus infection of glioblastoma cells I pair the transcriptome with the epitranscriptome read from long-read sequencing (<a href="https://doi.org/10.3390/v18020249"><i>Viruses</i>, 2026</a>), and with Clarisse Reis I map splicing in encephalitic flaviviruses and chikungunya.</li>
+        <li><b>Sodium-channel disorders.</b> SCN1A and SCN2A each carry a neonatal and an adult version of exon 5. The next phase of NaVscape tests whether losing one channel shifts that switch in its paralogue, in neurons derived from patients with Dravet syndrome and SCN2A-related autism.</li>
+      </ul>
+      <p class="meta">All of it runs on <a href="https://github.com/luciorq/isoformic/">Isoformic</a>, the transcript-level workflow I built during my PhD with Luigi Marchionni, Paulo Amaral and Glória Franco.</p>
     </article>
     <ul class="more">
     <li><b>Multi-omic atlas of central nervous system channelopathies</b><br><span class="muted">2026 onward, <a href="https://www.rededorsaoluiz.com.br/instituto/idor/ciencia-pioneira/">Pioneer Science</a> at IDOR. Co-led with Erik Aranha Rossi, with Bruno Solano, Marília Zaluar and Zaquer Costa-Ferro. Its first output is <a href="https://iza-mamede.shinyapps.io/NaVscape/">NaVscape</a>, 17 curated SCN1A and SCN2A perturbation datasets with 11 reprocessed through one pipeline; phase 2 tests whether losing one sodium channel shifts exon 5 use in its paralogue, in patient-derived neurons.</span></li>
-    <li><b>RNA modifications in long-read sequencing</b><br><span class="muted">2024 onward, with Glória Franco and Clarisse Reis at UFMG.</span></li>
+    <li><b>RNA modifications in long-read sequencing</b><br><span class="muted">2024 onward, with Glória Franco and Clarisse Reis at UFMG. Mapping modified sites on host transcripts during Zika virus infection, shared as a public <a href="https://github.com/iza-mcac/track-hub_zkvirusmods">genome browser track hub</a>.</span></li>
   </ul>
     </div>
   </div>
@@ -205,7 +208,7 @@ nav .links a:hover{color:var(--ink)}
       <li><span class="y">tidyomics</span><span>Contributor to the tidyomics ecosystem for omic data analysis in R.<small><a href="https://doi.org/10.1038/s41592-024-02299-2">Nature Methods, 2024</a></small></span></li>
     </ul>
     <h2 style="margin-top:36px">Travel fellowships</h2>
-    <p class="muted" style="margin:0">BioC2021 and BioC2023 (Bioconductor), CSHL Biological Data Science 2022, two Keystone Symposia in 2021, and CABANA SCS2021.</p>
+    <p class="muted" style="margin:0">BioC2021 and BioC2023 (Bioconductor), CSHL Biological Data Science 2022, the Molecular Biosystems Conference in 2023 and 2025, two Keystone Symposia in 2021, and CABANA SCS2021.</p>
   </div>
 </div></section>
 
@@ -334,10 +337,10 @@ const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>'
 const tc = t => `var(--t-${t})`;
 const href = p => p.doi ? 'https://doi.org/' + p.doi : (p.url || '#');
 const ME = 'Izabela Mamede';
-const QUIET = new Set(['Marcelo R Luizon', 'Karina Braga Gomes', 'Valeria C Sandrim']);
-const ANCHOR = {'Daniel Mucida': [-.34, -.18], 'John L Rinn': [-.28, .3], 'Glória Regina Franco': [.26, .14], 'Thomaz Luscher-Dias': [.38, -.1], 'Paulo P Amaral': [.1, .3], 'Helder Nakaya': [.36, .42], 'Bruno Solano': [.4, -.2], 'i-idor': [.02, -.36], 'i-bioc': [-.22, -.3]};
-const ANCHOR_NARROW = {'Daniel Mucida': [-.25, -.34], 'John L Rinn': [-.22, .4], 'Bruno Solano': [.3, -.44], 'Paulo P Amaral': [.24, .4], 'Helder Nakaya': [-.3, .1], 'Glória Regina Franco': [.18, .2], 'i-idor': [-.22, -.3], 'i-bioc': [.3, .14]};
-const FEATURED = new Set(['Daniel Mucida', 'John L Rinn', 'Bruno Solano', 'Helder Nakaya', 'Paulo P Amaral']);
+const QUIET = new Set(['Marcelo R Luizon', 'Karina Braga Gomes', 'Valeria C Sandrim', 'Lívia Cristina Ribeiro Teixeira', 'Juliana de O Cruz']);
+const ANCHOR = {'Daniel Mucida': [-.38, -.14], 'John L Rinn': [-.28, .3], 'Glória Regina Franco': [.26, .14], 'Thomaz Luscher-Dias': [.38, -.1], 'Paulo P Amaral': [.1, .3], 'Helder Nakaya': [.36, .42], 'Bruno Solano': [.4, -.2], 'Luigi Marchionni': [-.36, .1], 'i-idor': [.06, -.36], 'i-bioc': [-.14, -.42]};
+const ANCHOR_NARROW = {'Daniel Mucida': [-.25, -.34], 'Luigi Marchionni': [.26, .02], 'John L Rinn': [-.22, .4], 'Bruno Solano': [.3, -.44], 'Paulo P Amaral': [.24, .4], 'Helder Nakaya': [-.3, .1], 'Glória Regina Franco': [.18, .2], 'i-idor': [-.22, -.3], 'i-bioc': [.3, .14]};
+const FEATURED = new Set(['Daniel Mucida', 'Luigi Marchionni', 'John L Rinn', 'Bruno Solano', 'Helder Nakaya', 'Paulo P Amaral']);
 let narrow = false;
 const INITS = [
   {id: 'i-idor', name: 'Pioneer Science', short: 'Pioneer Science', url: 'https://www.rededorsaoluiz.com.br/instituto/idor/ciencia-pioneira/', year: 2025, papers: ['navscape', '41347231', '42139069', '42531721', '42855279'],
